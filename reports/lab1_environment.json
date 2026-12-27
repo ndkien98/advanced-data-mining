@@ -1,0 +1,93 @@
+{
+  "generated_at_utc": "2026-12-27T13:56:01.605946+00:00",
+  "os": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "logical_processors": 8,
+  "ram_total_bytes": 17179869184,
+  "python_version": "3.11.9",
+  "pyspark_version": "3.5.10",
+  "java_home": "C:\\Users\\nguye\\AppData\\Local\\Programs\\EclipseAdoptium\\jdk-17.0.21.1+2",
+  "java_version": "openjdk version \"17.0.21.1\" 2026-11-17",
+  "spark_master": "local[2]",
+  "default_parallelism": 2,
+  "tests": [
+    {
+      "group_count": 5,
+      "rows": 10000,
+      "rows_per_group": 2000,
+      "groups": [
+        {
+          "group_id": 0,
+          "count": 2000
+        },
+        {
+          "group_id": 1,
+          "count": 2000
+        },
+        {
+          "group_id": 2,
+          "count": 2000
+        },
+        {
+          "group_id": 3,
+          "count": 2000
+        },
+        {
+          "group_id": 4,
+          "count": 2000
+        }
+      ],
+      "partitions": 2,
+      "elapsed_seconds": 8.101
+    },
+    {
+      "group_count": 10,
+      "rows": 10000,
+      "rows_per_group": 1000,
+      "groups": [
+        {
+          "group_id": 0,
+          "count": 1000
+        },
+        {
+          "group_id": 1,
+          "count": 1000
+        },
+        {
+          "group_id": 2,
+          "count": 1000
+        },
+        {
+          "group_id": 3,
+          "count": 1000
+        },
+        {
+          "group_id": 4,
+          "count": 1000
+        },
+        {
+          "group_id": 5,
+          "count": 1000
+        },
+        {
+          "group_id": 6,
+          "count": 1000
+        },
+        {
+          "group_id": 7,
+          "count": 1000
+        },
+        {
+          "group_id": 8,
+          "count": 1000
+        },
+        {
+          "group_id": 9,
+          "count": 1000
+        }
+      ],
+      "partitions": 2,
+      "elapsed_seconds": 2.656
+    }
+  ]
+}

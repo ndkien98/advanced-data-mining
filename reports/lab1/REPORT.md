@@ -31,6 +31,10 @@ dòng giờ từ 2011 đến 2012 và 17 thuộc tính. Chi tiết nguồn và q
 nằm trong [`data/PROVENANCE.md`](../../data/PROVENANCE.md). Đây là dữ liệu mô
 phỏng để thực hành, không phải quan sát thực tế.
 
+Ảnh chụp môi trường thực thi:
+
+![Môi trường thực thi Java, Python và PySpark](figures/01_environment.png)
+
 ## 3. Quy trình KDD và mã trọng tâm
 
 Quy trình xuyên suốt bốn Lab:
@@ -71,6 +75,8 @@ nhất nằm trong JSON. Ảnh chụp terminal thật của lần xác minh này
 `figures/01_environment.png`, `figures/02_spark_smoke.png` và
 `figures/03_exploration.png`.
 
+![Spark smoke test với hai cấu hình nhóm](figures/02_spark_smoke.png)
+
 ### 4.2 Khảo sát Bike Sharing
 
 Kết quả schema, 10 dòng mẫu, số dòng/cột và thống kê `temp`, `hum`,
@@ -85,6 +91,8 @@ Kết quả schema, 10 dòng mẫu, số dòng/cột và thống kê `temp`, `hu
 Ảnh chụp thực thi `scripts/lab1_explore.py` và output thống kê được lưu trong
 `reports/lab1/figures/03_exploration.png`. Ảnh chỉ chứa nội dung terminal,
 không có khung chat.
+
+![Kết quả khảo sát dữ liệu Bike Sharing trên Spark](figures/03_exploration.png)
 
 | Thống kê | `temp` | `hum` | `windspeed` | `cnt` |
 |---|---:|---:|---:|---:|
@@ -138,7 +146,8 @@ synthetic chỉ xác nhận pipeline, không khái quát hóa hành vi người 
   library. Cả hai script vẫn chạy thành công; không tải `winutils.exe` từ nguồn
   không rõ.
 - Spark UI: không bắt buộc; nếu chụp, chỉ chụp khi ứng dụng còn chạy.
-- Ảnh chụp terminal thật đã lưu tại `reports/lab1/figures/`; không dùng ảnh dựng.
+- Ảnh terminal thật đã được chèn tại các phần tương ứng; bản gốc nằm trong
+  `reports/lab1/figures/`.
 
 ## 7. Khai báo, tài liệu và nộp bài
 

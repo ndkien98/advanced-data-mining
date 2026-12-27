@@ -15,6 +15,7 @@ from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (
+    Image as PDFImage,
     PageBreak,
     Paragraph,
     Preformatted,
@@ -176,6 +177,21 @@ def fmt(value, digits=3):
         return f"{float(value):,.{digits}f}"
     except (TypeError, ValueError):
         return str(value)
+
+
+def evidence_image(filename, max_width, max_height):
+    image_path = REPORT_DIR / "figures" / filename
+    if not image_path.is_file():
+        raise FileNotFoundError(f"Evidence image not found: {image_path}")
+    image = PDFImage(str(image_path))
+    scale = min(
+        max_width / image.imageWidth,
+        max_height / image.imageHeight,
+    )
+    image.drawWidth = image.imageWidth * scale
+    image.drawHeight = image.imageHeight * scale
+    image.hAlign = "CENTER"
+    return image
 
 
 def build_report() -> Path:
@@ -475,7 +491,8 @@ def build_report() -> Path:
                 "reports/lab1/lab1_exploration.json và "
                 "reports/lab1/terminal_evidence.txt. Ảnh chụp terminal thật "
                 "được lưu trong reports/lab1/figures/ (môi trường, smoke test "
-                "và khảo sát); ảnh chỉ chứa nội dung terminal.",
+                "và khảo sát), đồng thời được chèn ở Phụ lục B; ảnh chỉ chứa "
+                "nội dung terminal.",
                 styles,
             ),
             p(
@@ -526,6 +543,25 @@ def build_report() -> Path:
             styles,
             compact=True,
         )
+    )
+    story.extend(
+        [
+            PageBreak(),
+            p("Phụ lục B. Ảnh chụp minh chứng terminal", styles, "heading"),
+            p(
+                "Các ảnh dưới đây được chụp trực tiếp từ terminal khi chạy bài "
+                "thực hành; không chứa khung chat.",
+                styles,
+            ),
+            p("Hình B.1. Môi trường thực thi", styles, "small"),
+            evidence_image("01_environment.png", content_width, 100 * mm),
+            Spacer(1, 2 * mm),
+            p("Hình B.2. Spark smoke test hai cấu hình", styles, "small"),
+            evidence_image("02_spark_smoke.png", content_width, 100 * mm),
+            Spacer(1, 2 * mm),
+            p("Hình B.3. Khảo sát Bike Sharing", styles, "small"),
+            evidence_image("03_exploration.png", content_width, 100 * mm),
+        ]
     )
 
     document = SimpleDocTemplate(

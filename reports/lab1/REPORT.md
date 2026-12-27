@@ -1,7 +1,7 @@
 # ADM Lab 1 — Spark local và khảo sát Bike Sharing
 
-> Báo cáo thực nghiệm được tạo sau khi chạy Spark local. Cần bổ sung tên/mã
-> học viên và ảnh chụp màn hình terminal thật trước khi nộp LMS.
+> Báo cáo thực nghiệm được tạo sau khi chạy Spark local. Ảnh chụp terminal thật
+> được lưu trong `reports/lab1/figures/`.
 
 ## 1. Thông tin và mục tiêu
 
@@ -58,15 +58,18 @@ Chương trình kiểm tra cả hai cấu hình trong cùng một lần chạy:
 
 | Số nhóm | Số dòng | Số dòng mỗi nhóm | Partition | Thời gian chạy |
 |---:|---:|---:|---:|---:|
-| 5 (mặc định) | 10.000 | 2.000 | 2 | 8.101 giây |
-| 10 (thử nghiệm thay đổi) | 10.000 | 1.000 | 2 | 2.656 giây |
+| 5 (mặc định) | 10.000 | 2.000 | 2 | 7.207 giây |
+| 10 (thử nghiệm thay đổi) | 10.000 | 1.000 | 2 | 1.168 giây |
 
 Kết quả gốc được lưu tại `reports/lab1_environment.json` và bản sao trong
 `reports/lab1/`. Cả hai cấu hình đủ số nhóm và tổng số dòng. Lần chạy 5 nhóm
 được thực thi trước nên bao gồm chi phí khởi tạo job/warm-up; không dùng hai thời
-gian này để kết luận cấu hình 10 nhóm nhanh hơn. Log terminal được lưu ở
-`reports/lab1/terminal_evidence.txt`; ảnh chụp terminal thật cần bổ sung trước
-khi nộp.
+gian này để kết luận cấu hình 10 nhóm nhanh hơn. Đây là số đo của lần chạy xác
+minh ngày 27/12/2026; kết quả có thể thay đổi theo tải máy. Transcript
+`reports/lab1/terminal_evidence.txt` ghi lại một lần chạy trước đó; số liệu mới
+nhất nằm trong JSON. Ảnh chụp terminal thật của lần xác minh này:
+`figures/01_environment.png`, `figures/02_spark_smoke.png` và
+`figures/03_exploration.png`.
 
 ### 4.2 Khảo sát Bike Sharing
 
@@ -79,10 +82,9 @@ Kết quả schema, 10 dòng mẫu, số dòng/cột và thống kê `temp`, `hu
 | Số cột | 17 | 17 |
 | Biến mục tiêu | `cnt` | `cnt` |
 
-Ảnh chụp thực thi `scripts/lab1_explore.py` và phần output thống kê:
-chưa được lưu dưới dạng ảnh; log lệnh và output thực tế nằm trong
-`reports/lab1/terminal_evidence.txt`. Bảng thống kê và diễn giải được trình bày
-ở báo cáo PDF.
+Ảnh chụp thực thi `scripts/lab1_explore.py` và output thống kê được lưu trong
+`reports/lab1/figures/03_exploration.png`. Ảnh chỉ chứa nội dung terminal,
+không có khung chat.
 
 | Thống kê | `temp` | `hum` | `windspeed` | `cnt` |
 |---|---:|---:|---:|---:|
@@ -136,8 +138,7 @@ synthetic chỉ xác nhận pipeline, không khái quát hóa hành vi người 
   library. Cả hai script vẫn chạy thành công; không tải `winutils.exe` từ nguồn
   không rõ.
 - Spark UI: không bắt buộc; nếu chụp, chỉ chụp khi ứng dụng còn chạy.
-- Ảnh chụp terminal thật: cần bổ sung trước khi nộp; không dùng ảnh dựng thay
-  cho ảnh chạy thật.
+- Ảnh chụp terminal thật đã lưu tại `reports/lab1/figures/`; không dùng ảnh dựng.
 
 ## 7. Khai báo, tài liệu và nộp bài
 

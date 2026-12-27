@@ -473,8 +473,9 @@ def build_report() -> Path:
             p(
                 "Minh chứng: reports/lab1/lab1_environment.json, "
                 "reports/lab1/lab1_exploration.json và "
-                "reports/lab1/terminal_evidence.txt. Ảnh chụp màn hình terminal "
-                "thật chưa được lưu; bổ sung trước khi nộp LMS.",
+                "reports/lab1/terminal_evidence.txt. Ảnh chụp terminal thật "
+                "được lưu trong reports/lab1/figures/ (môi trường, smoke test "
+                "và khảo sát); ảnh chỉ chứa nội dung terminal.",
                 styles,
             ),
             p(

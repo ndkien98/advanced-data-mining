@@ -149,7 +149,8 @@ synthetic chỉ xác nhận pipeline, không khái quát hóa hành vi người 
   chương trình khảo sát cùng bản thảo báo cáo. Sinh viên cần tự chạy, kiểm tra,
   giải thích mã và chịu trách nhiệm về kết quả nộp.
 - URL repository: https://github.com/ndkien98/advanced-data-mining
-- Tag Lab 1 / commit đầy đủ: chưa tạo trong phiên này
+- Tag Lab 1: `lab01` — https://github.com/ndkien98/advanced-data-mining/tree/lab01
+- Commit Lab 1: `83a7e546806034cb8347081430f7ab21ac7e95f4`
 - Báo cáo PDF: `reports/lab1/ADM_B26CHHT050_Lab01.pdf`
 
 Tài liệu tham khảo: Fanaee-T, H. (2013), *Bike Sharing Dataset*, UCI Machine

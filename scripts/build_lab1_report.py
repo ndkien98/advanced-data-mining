@@ -484,10 +484,12 @@ def build_report() -> Path:
                 styles,
             ),
             p(
-                "Tag Lab 1 / commit: chưa tạo trong phiên này. Tài liệu UCI được "
-                "tham khảo: Fanaee-T, H. (2013), Bike Sharing Dataset, UCI Machine "
-                "Learning Repository, DOI 10.24432/C5W894. Bộ CSV đang dùng là "
-                "synthetic, không phải dữ liệu UCI thật.",
+                "GitHub: https://github.com/ndkien98/advanced-data-mining<br/>"
+                "Tag Lab 1: lab01<br/>"
+                "Commit Lab 1: 83a7e546806034cb8347081430f7ab21ac7e95f4<br/>"
+                "Tài liệu UCI được tham khảo: Fanaee-T, H. (2013), Bike Sharing "
+                "Dataset, UCI Machine Learning Repository, DOI 10.24432/C5W894. "
+                "Bộ CSV đang dùng là synthetic, không phải dữ liệu UCI thật.",
                 styles,
                 "small",
             ),
